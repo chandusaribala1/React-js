@@ -1,0 +1,65 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  width: 100vw;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin-top: 30px;
+}
+
+.employee-list {
+  width: 20%;
+}
+
+.employee-list button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  background: #353638;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.grid-container {
+  width: 70%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  gap: 8px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.cell.present {
+  background-color: #28a745;
+}
+
+.cell.absent {
+  background-color: #dc3545;
+}
+
+.cell.half-day {
+  background-color: #ffc107;
+  color: black;
+}

@@ -1,0 +1,132 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Chandana Saribali"
+    },
+    {
+      "id": "2",
+      "name": "Reethika"
+    },
+    {
+      "id": "3",
+      "name": "Hithesh"
+    },
+    {
+      "id": "4",
+      "name": "Siri"
+    },
+    {
+      "id": "5",
+      "name": "Janu"
+    },
+    {
+      "id": "6",
+      "name": "Sowmya"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "1",
+      "employeeId": 1,
+      "day": 1,
+      "status": "Absent"
+    },
+    {
+      "id": "2",
+      "employeeId": 1,
+      "day": 2,
+      "status": "Present"
+    },
+    {
+      "id": "3",
+      "employeeId": 1,
+      "day": 3,
+      "status": "Absent"
+    },
+    {
+      "id": "4",
+      "employeeId": 2,
+      "day": 1,
+      "status": "Present"
+    },
+    {
+      "id": "5",
+      "employeeId": 2,
+      "day": 2,
+      "status": "Present"
+    },
+    {
+      "id": "6",
+      "employeeId": 3,
+      "day": 1,
+      "status": "Present"
+    },
+    {
+      "id": "7",
+      "employeeId": 3,
+      "day": 2,
+      "status": "Absent"
+    },
+    {
+      "id": "8",
+      "employeeId": 3,
+      "day": 3,
+      "status": "Present"
+    },
+    {
+      "id": "9",
+      "employeeId": 4,
+      "day": 1,
+      "status": "Half-day"
+    },
+    {
+      "id": "10",
+      "employeeId": 4,
+      "day": 2,
+      "status": "Present"
+    },
+    {
+      "id": "11",
+      "employeeId": 4,
+      "day": 3,
+      "status": "Present"
+    },
+    {
+      "id": "12",
+      "employeeId": 5,
+      "day": 1,
+      "status": "Present"
+    },
+    {
+      "id": "13",
+      "employeeId": 5,
+      "day": 2,
+      "status": "Absent"
+    },
+    {
+      "id": "14",
+      "employeeId": 5,
+      "day": 3,
+      "status": "Half-day"
+    },
+    {
+      "id": "15",
+      "employeeId": 6,
+      "day": 1,
+      "status": "Present"
+    },
+    {
+      "id": "16",
+      "employeeId": 6,
+      "day": 2,
+      "status": "Present"
+    },
+    {
+      "id": "17",
+      "employeeId": 6,
+      "day": 3,
+      "status": "Present"
+    }
+  ]
+}
